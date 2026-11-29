@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1510 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(KAOUTAR ZAHIR) Tj
+T* (AI & Machine Learning Developer | Full Stack Developer) Tj
+T* (Safi, Morocco \(Mobility: Marrakech & Remote\) | zahirkaoutar2003@gmail.com) Tj
+T* (GitHub: https://github.com/ZahirKaoutar) Tj
+T* (LinkedIn: https://www.linkedin.com/in/kaoutar-zahir-39a024284/) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (- YouCode - UM6P Safi \(2025 - 2027, In progress\): Full Stack Web & AI) Tj
+T* (- ISTA NTIC Safi \(2022 - 2024\): Specialized Technician in Digital Development \(Bac+2\)) Tj
+T* (- University Studies \(2022\): Biology Studies) Tj
+T* (- Lycee El Hidaya Issalmiya Safi \(2021 - 2022\): Bac in Physical Sciences) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* (- INVENEO | Full Stack Developer Intern \(May 2026 - July 2026, Marrakech\)) Tj
+T* (  Built Job Portal recruitment platform, employer analytics dashboard & REST APIs.) Tj
+T* (- Province de Safi | Python Developer Intern \(July 2024 - August 2024, Safi\)) Tj
+T* (  Built desktop software to automate official document generation & printing.) Tj
+T* (- Sabri Joud | Laravel Developer Intern \(April 2024 - May 2024, Safi\)) Tj
+T* (  Built e-commerce web platform with Filament & Livewire backoffice.) Tj
+T* () Tj
+T* (FEATURED PROJECTS) Tj
+T* (- Student Mental Health Risk Prediction \(Sante-mentale-etudiant\)) Tj
+T* (- BloodConnect \(SangBanque\) - Laravel Full Stack) Tj
+T* (- MeteoRisk \(marocco_weather_pipeline\) - Airflow, PostgreSQL, Docker) Tj
+T* (- BrainScan AI \(cerveaux\) - TensorFlow/Keras CNN, Streamlit) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001803 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1873
+%%EOF
