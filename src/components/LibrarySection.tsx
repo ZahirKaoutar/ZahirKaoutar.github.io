@@ -17,25 +17,25 @@ export function LibrarySection() {
       <div className="mb-14 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs font-semibold tracking-widest text-[#a78bfa] uppercase">
-            The Grand Shelf
+            La Grande Bibliothèque
           </p>
           <h2 className="mt-2 font-serif text-4xl font-semibold text-[#f3efe6] sm:text-5xl">
-            Featured Project Tomes
+            Tomes des Projets Phares
           </h2>
           <p className="mt-3 max-w-2xl text-sm text-[#c2bba8]">
-            Select any volume from the library to open its pages, inspect system architecture,
-            and explore the verified GitHub implementation.
+            Sélectionnez n&apos;importe quel volume de la bibliothèque pour ouvrir ses pages,
+            explorer l&apos;architecture système et consulter l&apos;implémentation sur GitHub.
           </p>
         </div>
 
         <div className="inline-flex items-center gap-2 rounded-full border border-[#f3efe6]/10 bg-[#0d1324] px-3.5 py-1.5 font-mono text-xs text-[#c2bba8]">
           <BookMarked className="h-3.5 w-3.5 text-[#a78bfa]" aria-hidden="true" />
-          <span>4 Curated Volumes</span>
+          <span>4 Volumes Sélectionnés</span>
         </div>
       </div>
 
       {/* 4 Featured 3D Books Grid */}
-      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid items-stretch gap-6 sm:grid-cols-2 xl:grid-cols-4">
         {FEATURED_PROJECTS.map((project, index) => (
           <MagicalBookCard
             key={project.id}
@@ -57,10 +57,10 @@ export function LibrarySection() {
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <div>
             <h3 className="font-serif text-2xl font-semibold text-[#f3efe6]">
-              GitHub Repository Archive
+              Archives des Dépôts GitHub
             </h3>
             <p className="mt-1 text-xs text-[#c2bba8]">
-              Additional verified public repositories from{' '}
+              Autres dépôts publics vérifiés de{' '}
               <a
                 href={PROFILE.github}
                 target="_blank"
@@ -71,7 +71,7 @@ export function LibrarySection() {
               </a>
               {isLive && (
                 <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
-                  ● Live GitHub API
+                  ● API GitHub en direct
                 </span>
               )}
             </p>
@@ -84,7 +84,7 @@ export function LibrarySection() {
             className="inline-flex items-center gap-2 rounded-lg border border-[#f3efe6]/15 bg-[#141b2d] px-3.5 py-2 text-xs font-medium text-[#f3efe6] transition-colors hover:border-[#8b5cf6]/50"
           >
             <Github className="h-3.5 w-3.5" aria-hidden="true" />
-            View All Repositories
+            Voir tous les dépôts
           </a>
         </div>
 

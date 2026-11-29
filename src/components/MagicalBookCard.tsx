@@ -27,13 +27,13 @@ export function MagicalBookCard({ project, index, onOpen }: MagicalBookCardProps
         duration: shouldReduceMotion ? 0 : 0.55,
         delay: shouldReduceMotion ? 0 : index * 0.08,
       }}
-      className="perspective-1500 group"
+      className="perspective-1500 group h-full"
     >
       <button
         type="button"
         onClick={handleClick}
-        aria-label={`Open ${project.title} project book`}
-        className="relative block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#a78bfa] rounded-r-2xl"
+        aria-label={`Ouvrir le tome du projet ${project.title}`}
+        className="relative flex h-full w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#a78bfa] rounded-r-2xl"
       >
         {/* 3D Book Container */}
         <motion.div
@@ -46,7 +46,7 @@ export function MagicalBookCard({ project, index, onOpen }: MagicalBookCardProps
                   transition: { duration: 0.35, ease: [0.22, 1, 0.36, 1] },
                 }
           }
-          className="preserve-3d relative flex h-[380px] w-full overflow-hidden rounded-l-sm rounded-r-2xl border border-[#f3efe6]/15 shadow-[0_22px_45px_-12px_rgba(0,0,0,0.85)] transition-shadow duration-300 group-hover:shadow-[0_28px_60px_-12px_rgba(139,92,246,0.28)]"
+          className="preserve-3d relative flex min-h-[340px] h-full w-full overflow-hidden rounded-l-sm rounded-r-2xl border border-[#f3efe6]/15 shadow-[0_22px_45px_-12px_rgba(0,0,0,0.85)] transition-shadow duration-300 group-hover:shadow-[0_28px_60px_-12px_rgba(139,92,246,0.28)]"
         >
           {/* Book Spine */}
           <div
@@ -122,12 +122,12 @@ export function MagicalBookCard({ project, index, onOpen }: MagicalBookCardProps
                 )}
               </div>
 
-              <div className="flex items-center justify-between border-t border-[#f3efe6]/10 pt-3 text-xs font-medium text-[#f3efe6]">
-                <span className="inline-flex items-center gap-1.5 text-[#a78bfa] transition-transform duration-300 group-hover:translate-x-1">
+              <div className="flex items-center justify-between gap-2 border-t border-[#f3efe6]/10 pt-3 text-xs font-medium text-[#f3efe6]">
+                <span className="inline-flex shrink-0 items-center gap-1.5 text-[#a78bfa] transition-transform duration-300 group-hover:translate-x-1">
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                  Open Tome
+                  Ouvrir le tome
                 </span>
-                <span className="font-mono text-[10px] text-[#c2bba8]/70">
+                <span className="min-w-0 truncate font-mono text-[10px] text-[#c2bba8]/70">
                   {project.repoName}
                 </span>
               </div>

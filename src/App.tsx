@@ -27,7 +27,7 @@ export function App() {
 
         <footer className="relative z-10 border-t border-[#f3efe6]/10 bg-[#080c17]/90 py-8 text-center text-xs text-[#c2bba8]">
           <p>
-            © {new Date().getFullYear()} {PROFILE.name}. Built with React, TypeScript, Tailwind CSS
+            © {new Date().getFullYear()} {PROFILE.name}. Conçu avec React, TypeScript, Tailwind CSS
             &amp; Framer Motion.
           </p>
         </footer>

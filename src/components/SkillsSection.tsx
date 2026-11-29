@@ -17,13 +17,13 @@ export function SkillsSection() {
     <section id="skills" className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6">
       <div className="mb-12">
         <p className="text-xs font-semibold tracking-widest text-[#a78bfa] uppercase">
-          Arcana &amp; Craft
+          Savoir-faire
         </p>
         <h2 className="mt-2 font-serif text-4xl font-semibold text-[#f3efe6] sm:text-5xl">
-          Technical Skills
+          Compétences Techniques
         </h2>
         <p className="mt-3 max-w-2xl text-sm text-[#c2bba8]">
-          Technologies practiced across verified GitHub repositories and professional internships.
+          Technologies pratiquées à travers mes projets GitHub et mes expériences en entreprise.
         </p>
       </div>
 

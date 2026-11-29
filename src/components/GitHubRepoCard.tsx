@@ -6,7 +6,7 @@ interface GitHubRepoCardProps {
 }
 
 export function GitHubRepoCard({ repo }: GitHubRepoCardProps) {
-  const updatedDate = new Date(repo.pushed_at).toLocaleDateString('en-US', {
+  const updatedDate = new Date(repo.pushed_at).toLocaleDateString('fr-FR', {
     month: 'short',
     year: 'numeric',
   });
@@ -38,8 +38,8 @@ export function GitHubRepoCard({ repo }: GitHubRepoCardProps) {
       </div>
 
       <div className="mt-4 flex items-center justify-between border-t border-[#f3efe6]/10 pt-3 font-mono text-[11px] text-[#c2bba8]/80">
-        <span>{repo.language || 'Repository'}</span>
-        <span>Updated {updatedDate}</span>
+        <span>{repo.language || 'Dépôt'}</span>
+        <span>Mis à jour {updatedDate}</span>
       </div>
     </a>
   );

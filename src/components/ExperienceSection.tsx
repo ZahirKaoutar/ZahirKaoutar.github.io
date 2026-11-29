@@ -9,10 +9,10 @@ export function ExperienceSection() {
     <section id="experience" className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6">
       <div className="mb-12">
         <p className="text-xs font-semibold tracking-widest text-[#a78bfa] uppercase">
-          Chronicles
+          Chroniques
         </p>
         <h2 className="mt-2 font-serif text-4xl font-semibold text-[#f3efe6] sm:text-5xl">
-          Professional Experience
+          Expériences Professionnelles
         </h2>
       </div>
 

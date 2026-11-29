@@ -3,10 +3,10 @@ import { BookOpen, Menu, Volume2, VolumeX, X } from 'lucide-react';
 import { libraryAudio } from '../utils/sound';
 
 const NAV_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Library', href: '#library' },
-  { label: 'Experience', href: '#experience' },
+  { label: 'À propos', href: '#about' },
+  { label: 'Compétences', href: '#skills' },
+  { label: 'Bibliothèque', href: '#library' },
+  { label: 'Expériences', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -36,7 +36,7 @@ export function Navbar() {
         </a>
 
         {/* Desktop Nav */}
-        <nav aria-label="Primary Navigation" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Navigation principale" className="hidden items-center gap-7 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -52,8 +52,8 @@ export function Navbar() {
           <button
             type="button"
             onClick={toggleMute}
-            aria-label={muted ? 'Unmute library paper sounds' : 'Mute library paper sounds'}
-            title={muted ? 'Unmute paper sounds' : 'Mute paper sounds'}
+            aria-label={muted ? 'Activer les sons de pages' : 'Couper les sons de pages'}
+            title={muted ? 'Activer les sons de pages' : 'Couper les sons de pages'}
             className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#f3efe6]/15 bg-[#141b2d]/80 text-[#c2bba8] transition-colors hover:border-[#8b5cf6]/50 hover:text-[#f3efe6] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8b5cf6]"
           >
             {muted ? (
@@ -67,7 +67,7 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
             aria-expanded={mobileOpen}
-            aria-label="Toggle navigation menu"
+            aria-label="Ouvrir le menu de navigation"
             className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#f3efe6]/15 bg-[#141b2d]/80 text-[#c2bba8] transition-colors hover:text-[#f3efe6] md:hidden"
           >
             {mobileOpen ? (
