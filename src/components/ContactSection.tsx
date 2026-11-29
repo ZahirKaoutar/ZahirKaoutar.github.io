@@ -22,8 +22,7 @@ export function ContactSection() {
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#c2bba8]">
           À la recherche d&apos;une pré-embauche ou d&apos;un poste junior en développement Full
-          Stack, développement logiciel ou Intelligence Artificielle à Safi, Marrakech ou en
-          télétravail.
+          Stack, développement logiciel ou Intelligence Artificielle à Safi ou en télétravail.
         </p>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

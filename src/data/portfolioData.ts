@@ -12,7 +12,7 @@ export const PROFILE = {
   roles: ['Développeuse Full Stack Web & IA', 'Machine Learning & Deep Learning'],
   intro:
     "Développeuse Full Stack orientée Intelligence Artificielle, je conçois des applications web modernes (Laravel, Vue.js, API REST) et des solutions de Machine Learning et de Deep Learning. À la recherche d'une pré-embauche ou d'un poste junior.",
-  location: 'Safi, Maroc · Mobilité : Marrakech et autres villes',
+  location: 'Safi, Maroc',
   phone: '0771962960',
   email: 'zahirkaoutar@gmail.com',
   github: 'https://github.com/ZahirKaoutar',
